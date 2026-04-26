@@ -1,0 +1,61 @@
+.footer {
+  position: relative;
+  padding: 48px 0;
+}
+
+.topLine {
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--primary), transparent);
+  opacity: 0.3;
+  margin-bottom: 48px;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 800;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+
+}
+
+.logoBracket {
+  -webkit-text-fill-color: var(--primary-light);
+  font-weight: 400;
+}
+
+.tagline {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  max-width: 400px;
+}
+
+.socials {
+  display: flex;
+  gap: 28px;
+}
+
+.social {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.social:hover {
+  color: var(--primary-light);
+}
+
+.copy {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
